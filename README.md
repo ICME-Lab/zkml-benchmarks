@@ -15,7 +15,7 @@ The benchmark uses a simple multiclass classification model (`multiclass.onnx`) 
 
 | Framework | Total Time | Proof Generation | Key Features |
 |-----------|------------|------------------|--------------|
-| **Jolt-Atlas** | **~0.7s** | **~0.7s** | **Fastest performance, optimized circuits** |
+| **Jolt-Atlas** | **~0.7s** | **~0.7s** | **Fastest performance, sumcheck + lookpups = optimized circuits** |
 | Mina-ZKML | ~2.5-2.9s | ~2.5s | Multi-threaded, MINA blockchain integration |
 | EZKL | ~6+ minutes | ~18.3s | Comprehensive toolchain, Halo2-based |
 
