@@ -1,0 +1,15 @@
+function,duration_ms
+instantiate_witness_ctx,52.727
+Prover::prove_activation_step,1.051
+Prover::prove_requant,1.638
+Prover::prove_dense,0.943
+Prover::prove_activation_step,3.056
+Prover::prove_requant,6.754
+Prover::prove_dense,1.096
+Prover::prove_activation_step,2.651
+Prover::prove_requant,6.032
+Prover::prove_dense,1.114
+Prover::prove_activation_step,2.881
+Prover::prove_requant,5.676
+Prover::prove_dense,0.505
+prove_tables,67.808
